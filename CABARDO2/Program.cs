@@ -37,4 +37,4 @@
 
     Console.WriteLine($"Result: {result}");
     Console.WriteLine();
-}asdasd
+}
